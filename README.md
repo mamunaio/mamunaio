@@ -26,7 +26,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css,tailwind,bootstrap,react,nextjs,django,nodejs,wordpress,mysql,postgres,mongodb,gcp,aws,azure,vercel,nginx,git,github,vscode,figma&perline=13" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css,tailwind,bootstrap,react,nextjs,django,nodejs,wordpress,mysql,postgres,mongodb,gcp,aws,azure,vercel,nginx,git,github,vscode,figma&perline=13" alt="Tech stack icons" />
 </div>
 
 <br/>
